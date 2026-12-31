@@ -6,9 +6,7 @@ Live: https://muse.ai/s/portfolio-website-xcxg6xxwxv34xxxw8/jm_atIKz85H-UCEC6NUJ
 
 ## Demo
 
-![Portfolio preview](preview.png)
-
-▶️ [Watch demo video](demo.mp4) · 🌐 [Live website](https://muse.ai/s/portfolio-website-xcxg6xxwxv34xxxw8/jm_atIKz85H-UCEC6NUJ3eNYnuzaCaOIk7fYLdyhTeU)
+▶️ [Watch live demo](https://muse.ai/s/portfolio-website-xcxg6xxwxv34xxxw8/jm_atIKz85H-UCEC6NUJ3eNYnuzaCaOIk7fYLdyhTeU) · 🌐 [Live website](https://muse.ai/s/portfolio-website-xcxg6xxwxv34xxxw8/jm_atIKz85H-UCEC6NUJ3eNYnuzaCaOIk7fYLdyhTeU)
 
 ## Projects
 - IPL Cricket Data Analysis (Python, SQL, Power BI build kit, real Cricsheet data)
