@@ -4,6 +4,12 @@ Personal portfolio of Anish Kasurde, Data Analyst & AI/ML fresher from Pune, Ind
 
 Live: https://muse.ai/s/portfolio-website-xcxg6xxwxv34xxxw8/jm_atIKz85H-UCEC6NUJ3eNYnuzaCaOIk7fYLdyhTeU
 
+## Demo
+
+![Portfolio preview](preview.png)
+
+▶️ [Watch demo video](demo.mp4) · 🌐 [Live website](https://muse.ai/s/portfolio-website-xcxg6xxwxv34xxxw8/jm_atIKz85H-UCEC6NUJ3eNYnuzaCaOIk7fYLdyhTeU)
+
 ## Projects
 - IPL Cricket Data Analysis (Python, SQL, Power BI build kit, real Cricsheet data)
 - E-Commerce Sales Dashboard (Python, SQL, Streamlit, Plotly, synthetic data)
