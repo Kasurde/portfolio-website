@@ -6,6 +6,8 @@ Live: https://muse.ai/s/portfolio-website-xcxg6xxwxv34xxxw8/jm_atIKz85H-UCEC6NUJ
 
 ## Demo
 
+![Portfolio screenshot](preview.svg)
+
 ▶️ [Watch live demo](https://muse.ai/s/portfolio-website-xcxg6xxwxv34xxxw8/jm_atIKz85H-UCEC6NUJ3eNYnuzaCaOIk7fYLdyhTeU) · 🌐 [Live website](https://muse.ai/s/portfolio-website-xcxg6xxwxv34xxxw8/jm_atIKz85H-UCEC6NUJ3eNYnuzaCaOIk7fYLdyhTeU)
 
 ## Projects
